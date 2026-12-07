@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         IMAGE_VERSION = "uat-${BUILD_NUMBER}"
-        IMAGE_NAME = "ghcr.io/YOUR_GITHUB_USERNAME/jenkins-docker-practice:${IMAGE_VERSION}"
+        IMAGE_NAME = "ghcr.io/prasanthgit-08/jenkins-docker-practice:${IMAGE_VERSION}"
     }
 
     stages {
